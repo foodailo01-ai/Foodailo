@@ -1,0 +1,113 @@
+ ⚠ Fast Refresh had to perform a full reload. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+ ⨯ ./src/app/api/[...path]/route.ts
+Error:   [31mx[0m Expected ',', got '{'
+      ,-[[36;1;4mF:\Foodailo website\src\app\api\[...path]\route.ts[0m:1325:1]
+ [2m1322[0m | 
+ [2m1323[0m |     let sent = 0;
+ [2m1324[0m |     for (const uid of recipientIds) {
+ [2m1325[0m |       notify(title, ${sender}: , uid, /dashboard/restaurant?section=insights&restaurantId=, "staff", ["IN_APP", "PUSH"]);
+      : [35;1m                     ^[0m
+ [2m1326[0m |       sent++;
+ [2m1327[0m |     }
+ [2m1327[0m |     // also create a small audit-ish notification for sender confirmation via response (not stored as separate feed item needed)
+      `----
+
+Caused by:
+    Syntax Error
+
+Import trace for requested module:
+./src/app/api/[...path]/route.ts
+ ⨯ ./src/app/api/[...path]/route.ts
+Error:   [31mx[0m Expected ',', got '{'
+      ,-[[36;1;4mF:\Foodailo website\src\app\api\[...path]\route.ts[0m:1325:1]
+ [2m1322[0m | 
+ [2m1323[0m |     let sent = 0;
+ [2m1324[0m |     for (const uid of recipientIds) {
+ [2m1325[0m |       notify(title, ${sender}: , uid, /dashboard/restaurant?section=insights&restaurantId=, "staff", ["IN_APP", "PUSH"]);
+      : [35;1m                     ^[0m
+ [2m1326[0m |       sent++;
+ [2m1327[0m |     }
+ [2m1327[0m |     // also create a small audit-ish notification for sender confirmation via response (not stored as separate feed item needed)
+      `----
+
+Caused by:
+    Syntax Error
+
+Import trace for requested module:
+./src/app/api/[...path]/route.ts
+ ⨯ ./src/app/api/[...path]/route.ts
+Error:   [31mx[0m Expected ',', got '{'
+      ,-[[36;1;4mF:\Foodailo website\src\app\api\[...path]\route.ts[0m:1325:1]
+ [2m1322[0m | 
+ [2m1323[0m |     let sent = 0;
+ [2m1324[0m |     for (const uid of recipientIds) {
+ [2m1325[0m |       notify(title, ${sender}: , uid, /dashboard/restaurant?section=insights&restaurantId=, "staff", ["IN_APP", "PUSH"]);
+      : [35;1m                     ^[0m
+ [2m1326[0m |       sent++;
+ [2m1327[0m |     }
+ [2m1327[0m |     // also create a small audit-ish notification for sender confirmation via response (not stored as separate feed item needed)
+      `----
+
+Caused by:
+    Syntax Error
+
+Import trace for requested module:
+./src/app/api/[...path]/route.ts
+ ⨯ ./src/app/api/[...path]/route.ts
+Error:   [31mx[0m Expected ',', got '{'
+      ,-[[36;1;4mF:\Foodailo website\src\app\api\[...path]\route.ts[0m:1325:1]
+ [2m1322[0m | 
+ [2m1323[0m |     let sent = 0;
+ [2m1324[0m |     for (const uid of recipientIds) {
+ [2m1325[0m |       notify(title, ${sender}: , uid, /dashboard/restaurant?section=insights&restaurantId=, "staff", ["IN_APP", "PUSH"]);
+      : [35;1m                     ^[0m
+ [2m1326[0m |       sent++;
+ [2m1327[0m |     }
+ [2m1327[0m |     // also create a small audit-ish notification for sender confirmation via response (not stored as separate feed item needed)
+      `----
+
+Caused by:
+    Syntax Error
+
+Import trace for requested module:
+./src/app/api/[...path]/route.ts
+ ⨯ ./src/app/api/[...path]/route.ts
+Error:   [31mx[0m Expected ',', got '{'
+      ,-[[36;1;4mF:\Foodailo website\src\app\api\[...path]\route.ts[0m:1325:1]
+ [2m1322[0m | 
+ [2m1323[0m |     let sent = 0;
+ [2m1324[0m |     for (const uid of recipientIds) {
+ [2m1325[0m |       notify(title, ${sender}: , uid, /dashboard/restaurant?section=insights&restaurantId=, "staff", ["IN_APP", "PUSH"]);
+      : [35;1m                     ^[0m
+ [2m1326[0m |       sent++;
+ [2m1327[0m |     }
+ [2m1327[0m |     // also create a small audit-ish notification for sender confirmation via response (not stored as separate feed item needed)
+      `----
+
+Caused by:
+    Syntax Error
+
+Import trace for requested module:
+./src/app/api/[...path]/route.ts
+<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: ENOENT: no such file or directory, rename 'F:\Foodailo website\.next\cache\webpack\client-development-fallback\0.pack.gz_' -> 'F:\Foodailo website\.next\cache\webpack\client-development-fallback\0.pack.gz'
+ ⨯ ./src/app/api/[...path]/route.ts
+Error:   [31mx[0m Expected ',', got '{'
+      ,-[[36;1;4mF:\Foodailo website\src\app\api\[...path]\route.ts[0m:1325:1]
+ [2m1322[0m | 
+ [2m1323[0m |     let sent = 0;
+ [2m1324[0m |     for (const uid of recipientIds) {
+ [2m1325[0m |       notify(title, ${sender}: , uid, /dashboard/restaurant?section=insights&restaurantId=, "staff", ["IN_APP", "PUSH"]);
+      : [35;1m                     ^[0m
+ [2m1326[0m |       sent++;
+ [2m1327[0m |     }
+ [2m1327[0m |     // also create a small audit-ish notification for sender confirmation via response (not stored as separate feed item needed)
+      `----
+
+Caused by:
+    Syntax Error
+
+Import trace for requested module:
+./src/app/api/[...path]/route.ts
+ ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+ ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+ ⚠ Fast Refresh had to perform a full reload due to a runtime error.
